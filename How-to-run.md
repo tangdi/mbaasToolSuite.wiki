@@ -1,0 +1,1 @@
+1. install elastic search on local
